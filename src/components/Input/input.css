@@ -1,0 +1,16 @@
+.inputField {
+  display: flex;
+  flex-direction: column;
+}
+.inputField label {
+  font-size: 12px;
+}
+.inputField input {
+  padding: 4px;
+  outline-color: blue;
+}
+.inputField select {
+  width: 173px;
+  padding: 4px;
+  outline-color: blue;
+}

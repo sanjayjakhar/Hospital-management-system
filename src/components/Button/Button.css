@@ -1,0 +1,17 @@
+.button {
+  gap: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+  transition: all 0.1s;
+}
+
+.button:hover {
+  cursor: pointer;
+}
+.button:active {
+  transform: scale(0.95);
+}

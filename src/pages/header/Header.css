@@ -1,0 +1,24 @@
+.maincontainer {
+  box-shadow: 2px 0px 5px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+}
+.headcontainer1 {
+  display: flex;
+  align-items: center;
+}
+.headcontainer2 {
+  display: flex;
+  align-items: center;
+}
+.headcontainer1 .applogo {
+  height: 50px;
+  width: 50px;
+}
+.applogo img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}

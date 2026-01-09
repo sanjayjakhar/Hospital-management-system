@@ -1,0 +1,9 @@
+.patientTable .headCell {
+  font-weight: bold;
+}
+.admitTable .headCell{
+  font-weight: bold;
+}
+.roomTable .headCell{
+  font-weight: bold;
+}

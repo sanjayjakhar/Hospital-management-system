@@ -1,0 +1,17 @@
+.patientInventory {
+  margin: 0 24px;
+}
+.patientHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.patientHeader button {
+  background-color: royalblue;
+  color: white;
+}
+.buttons{
+  display: flex;
+  gap : 10px;
+}
